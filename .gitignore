@@ -1,0 +1,16 @@
+# Local runtime databases & user data
+database/*.sqlite
+database/*.sqlite3
+database/*.db
+database/local_storage.json
+
+# Environment & local machine configuration
+.env
+php.ini
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

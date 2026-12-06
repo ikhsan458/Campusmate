@@ -1,0 +1,3 @@
+# Prioritaskan index.php pada server Apache/XAMPP agar backend PHP tetap berjalan.
+# GitHub Pages mengabaikan .htaccess dan otomatis menjalankan index.html.
+DirectoryIndex index.php index.html
